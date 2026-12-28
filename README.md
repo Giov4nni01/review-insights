@@ -11,3 +11,5 @@ A web application to collect and analyze product reviews
 This is a learning project
 
 The application will initially run locally
+
+The project is developing using Git, Github, and Codex
