@@ -1,0 +1,17 @@
+# Installed dependencies
+/node_modules/
+
+# Generated Next.js output
+/.next/
+/out/
+
+# Local environment variables
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
