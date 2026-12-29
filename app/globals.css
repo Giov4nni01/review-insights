@@ -38,6 +38,20 @@ textarea {
   resize: vertical;
 }
 
+textarea[aria-invalid="true"] {
+  border-color: #b42318;
+}
+
+.counter {
+  margin: 4px 0 0;
+  color: #687386;
+  font-size: 14px;
+}
+
+.counter.over-limit {
+  color: #b42318;
+}
+
 button {
   margin-top: 16px;
   padding: 12px 20px;
@@ -49,6 +63,11 @@ button {
   cursor: pointer;
 }
 
-button:hover {
+button:hover:not(:disabled) {
   background: #1b4297;
+}
+
+button:disabled {
+  background: #687386;
+  cursor: not-allowed;
 }
